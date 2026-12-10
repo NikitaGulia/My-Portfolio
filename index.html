@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikita | Aspiring Data Analyst Portfolio</title>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons (CSS-only icons for clean visuals) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Link to External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-chart-line"></i> Nikita<span>.Analytics</span>
+            </a>
+
+            <!-- Pure CSS Mobile Menu Toggle -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+            <label for="nav-toggle" class="nav-toggle-label">
+                <span></span>
+            </label>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Me</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#education" class="nav-link">Education &amp; Training</a></li>
+                    <li><a href="#contact" class="nav-btn">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ================= 1. HERO / HOME SECTION ================= -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content fade-up">
+                <div class="badge">
+                    <i class="fa-solid fa-circle-check"></i> Open to Entry-Level Data Analyst Roles
+                </div>
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Nikita</span></h1>
+                <h2 class="hero-subtitle">Aspiring Data Analyst</h2>
+                <p class="hero-description">
+                    BCA student with hands-on training and foundational knowledge of Data Analytics tools. 
+                    Highly motivated to apply structured learning, data manipulation, and dynamic dashboard 
+                    creation workflows to solve entry-level business analytics challenges and support 
+                    data-driven decisions.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fa-solid fa-paper-plane"></i> Contact Me
+                    </a>
+                    <a href="Nikita_Data_Analyst_Resume.pdf" download class="btn btn-outline">
+                        <i class="fa-solid fa-file-arrow-down"></i> Download Resume
+                    </a>
+                    <a href="#projects" class="btn btn-ghost">
+                        View All 11 Projects <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="hero-quick-info">
+                    <span><i class="fa-solid fa-location-dot"></i> Gurugram, Haryana</span>
+                    <span><i class="fa-solid fa-graduation-cap"></i> BCA (2023 – Present)</span>
+                </div>
+            </div>
+
+            <!-- Decorative Analytics Visual Card (Pure CSS) -->
+            <div class="hero-visual fade-up delay-1">
+                <div class="analytics-card">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="card-title-bar">Analytics_Workflow_Overview</span>
+                    </div>
+                    <div class="card-body">
+                        <div class="metric-row">
+                            <div class="metric-box">
+                                <span class="metric-label">Portfolio Projects</span>
+                                <span class="metric-value">11</span>
+                                <span class="metric-tag">4 Core Domains</span>
+                            </div>
+                            <div class="metric-box">
+                                <span class="metric-label">Core Stack</span>
+                                <span class="metric-value">4+</span>
+                                <span class="metric-tag">BI, Excel, Python, SQL</span>
+                            </div>
+                        </div>
+                        <div class="chart-bars">
+                            <div class="bar-group">
+                                <div class="bar-label"><span>Power BI &amp; DAX</span><span>4 Dashboards</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 92%;"></div></div>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar-label"><span>MS Excel Analytics</span><span>3 Projects</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar-label"><span>Python &amp; MySQL Apps</span><span>2 Systems</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="bar-group">
+                                <div class="bar-label"><span>Python EDA &amp; Pipelines</span><span>2 Scripts</span></div>
+                                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME SECTION ================= -->
+    <section id="about" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Introduction</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+                    <h3>Career Objective</h3>
+                    <p>
+                        I am a Bachelor of Computer Applications (BCA) student with hands-on training and 
+                        foundational knowledge of Data Analytics tools. My goal is to apply structured learning, 
+                        data manipulation, and dynamic dashboard creation workflows to solve entry-level business 
+                        analytics challenges and support data-driven decisions.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>Academic &amp; Technical Foundation</h3>
+                    <p>
+                        Currently pursuing my <strong>BCA at Indira Gandhi University, Haryana (2023–Present)</strong>, 
+                        where I am establishing a solid baseline in software structures, database systems, and 
+                        logic building. Alongside my degree, I am undergoing intensive <strong>Data Analytics Training 
+                        at Zillionsoftech, Rewari (August 2026–Present)</strong>.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <h3>Core Analytics Interests</h3>
+                    <p>
+                        My primary interests lie in end-to-end data analytics workflows—including data cleaning, 
+                        ETL processing, database architecture, descriptive analysis, KPI metrics development, 
+                        and designing executive business dashboards that turn raw datasets into clear visual insights.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. TECHNICAL SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Capabilities &amp; Tools</span>
+                <h2 class="section-title">Technical Skills &amp; Key Learnings</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fa-solid fa-chart-column"></i></div>
+                        <h3>Data Visualization &amp; Tooling</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Power BI</li>
+                        <li>Interactive Dashboards</li>
+                        <li>DAX Formulas</li>
+                        <li>MS Excel</li>
+                        <li>Advanced Functions</li>
+                        <li>XLOOKUP</li>
+                        <li>Pivot Tables</li>
+                        <li>Excel Charts</li>
+                    </ul>
+                </div>
+
+                <!-- Category 2 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                        <h3>Programming &amp; Core Libraries</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Python</li>
+                        <li>NumPy</li>
+                        <li>Pandas</li>
+                        <li>Data Analysis</li>
+                        <li>Tkinter Framework</li>
+                        <li>GUI Development</li>
+                    </ul>
+                </div>
+
+                <!-- Category 3 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Database Management</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>SQL</li>
+                        <li>MySQL</li>
+                        <li>Writing Queries</li>
+                        <li>Table Joins</li>
+                        <li>GROUP BY Clauses</li>
+                        <li>CRUD Operations</li>
+                        <li>Relational Modeling</li>
+                    </ul>
+                </div>
+
+                <!-- Category 4 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <div class="skill-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h3>Core Methodologies</h3>
+                    </div>
+                    <ul class="skill-tags">
+                        <li>Data Cleaning</li>
+                        <li>ETL Processing</li>
+                        <li>KPI Metrics Development</li>
+                        <li>Descriptive Analysis</li>
+                        <li>Frontend-to-Backend DB Integration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 4. PROJECTS SECTION (ALL 11 PROJECTS) ================= -->
+    <section id="projects" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Hands-On Portfolio</span>
+                <h2 class="section-title">Key Projects Worked &amp; Trained On</h2>
+                <p class="section-subtitle">
+                    All 11 practical analytics, dashboarding, and database projects developed during academic and professional training.
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- CATEGORY A: POWER BI DASHBOARDS (4 PROJECTS) -->
+            <div class="project-category">
+                <div class="category-heading">
+                    <span class="category-badge">Category 01 • 4 Projects</span>
+                    <h3><i class="fa-solid fa-chart-pie"></i> Power BI Dashboards</h3>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">01</span>
+                            <i class="fa-solid fa-globe project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Global Sales Trends Dashboard</h4>
+                        <p class="project-desc">
+                            Interactive business dashboard focusing on Global Sales trends to track key performance indicators (KPIs) and monitor overall revenue growth across markets.
+                        </p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>DAX Formulas</span>
+                            <span>KPI Metrics</span>
+                            <span>Data Visualization</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">02</span>
+                            <i class="fa-solid fa-users-gear project-icon"></i>
+                        </div>
+                        <h4 class="project-title">HR Employee Attrition Dashboard</h4>
+                        <p class="project-desc">
+                            Interactive HR analytics dashboard designed to evaluate employee attrition metrics, workforce turnover patterns, and departmental retention KPIs.
+                        </p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>DAX Formulas</span>
+                            <span>HR Analytics</span>
+                            <span>Descriptive Analysis</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">03</span>
+                            <i class="fa-solid fa-cart-shopping project-icon"></i>
+                        </div>
+                        <h4 class="project-title">E-Commerce Customer Churn Dashboard</h4>
+                        <p class="project-desc">
+                            Interactive dashboard analyzing E-commerce customer churn segments to track customer turnover, behavioral KPIs, and revenue impact.
+                        </p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>DAX Formulas</span>
+                            <span>Customer Segmentation</span>
+                            <span>KPI Tracking</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">04</span>
+                            <i class="fa-solid fa-truck-fast project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Financial Supply Chain Logistics Dashboard</h4>
+                        <p class="project-desc">
+                            Interactive business dashboard analyzing financial supply chain logistics data to monitor operational KPIs, turnover efficiency, and revenue growth.
+                        </p>
+                        <div class="project-tech">
+                            <span>Power BI</span>
+                            <span>DAX Formulas</span>
+                            <span>ETL Processing</span>
+                            <span>Supply Chain KPIs</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- CATEGORY B: MS EXCEL ANALYTICS (3 PROJECTS) -->
+            <div class="project-category">
+                <div class="category-heading">
+                    <span class="category-badge">Category 02 • 3 Projects</span>
+                    <h3><i class="fa-solid fa-file-excel"></i> MS Excel Analytics</h3>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 5 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">05</span>
+                            <i class="fa-solid fa-arrow-trend-up project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Dynamic Sales Tracker</h4>
+                        <p class="project-desc">
+                            Designed a dynamic sales tracking solution utilizing advanced spreadsheet formulas, lookup functions, and structured reporting charts.
+                        </p>
+                        <div class="project-tech">
+                            <span>MS Excel</span>
+                            <span>Advanced Formulas</span>
+                            <span>XLOOKUP</span>
+                            <span>Excel Charts</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">06</span>
+                            <i class="fa-solid fa-hotel project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Hospitality Revenue Dashboard</h4>
+                        <p class="project-desc">
+                            Built a hospitality revenue dashboard leveraging conditional formatting and visual indicators to analyze booking data and revenue performance.
+                        </p>
+                        <div class="project-tech">
+                            <span>MS Excel</span>
+                            <span>Conditional Formatting</span>
+                            <span>Data Visualization</span>
+                            <span>Booking Analytics</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 7 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">07</span>
+                            <i class="fa-solid fa-calculator project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Monthly Operational Budget Planner</h4>
+                        <p class="project-desc">
+                            Created an automated monthly operational budget planner using pivot statistics and structured summaries to monitor expense categories.
+                        </p>
+                        <div class="project-tech">
+                            <span>MS Excel</span>
+                            <span>Pivot Tables</span>
+                            <span>Pivot Statistics</span>
+                            <span>Spreadsheet Automation</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- CATEGORY C: PYTHON & SQL APPLICATIONS (2 PROJECTS) -->
+            <div class="project-category">
+                <div class="category-heading">
+                    <span class="category-badge">Category 03 • 2 Projects</span>
+                    <h3><i class="fa-solid fa-server"></i> Python &amp; SQL Applications</h3>
+                </div>
+                <div class="projects-grid projects-grid-two">
+                    <!-- Project 8 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">08</span>
+                            <i class="fa-solid fa-user-graduate project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Student Management System</h4>
+                        <p class="project-desc">
+                            Built a functional desktop Student Management System using Python's Tkinter GUI framework, tightly coupled with a backend MySQL database to process and manipulate real-time CRUD data workflows.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Tkinter GUI</span>
+                            <span>MySQL</span>
+                            <span>SQL CRUD Operations</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 9 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">09</span>
+                            <i class="fa-solid fa-boxes-stacked project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Inventory &amp; Billing System</h4>
+                        <p class="project-desc">
+                            Developed a desktop Inventory and Billing System with a Tkinter frontend connected to a relational MySQL backend to handle real-time record creation, updates, queries, and billing workflows.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Tkinter GUI</span>
+                            <span>MySQL</span>
+                            <span>Relational Modeling</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- CATEGORY D: PYTHON DATA ANALYSIS (2 PROJECTS) -->
+            <div class="project-category">
+                <div class="category-heading">
+                    <span class="category-badge">Category 04 • 2 Projects</span>
+                    <h3><i class="fa-solid fa-code"></i> Python Data Analysis</h3>
+                </div>
+                <div class="projects-grid projects-grid-two">
+                    <!-- Project 10 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">10</span>
+                            <i class="fa-solid fa-filter project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Multi-Source Data Cleaning Pipeline</h4>
+                        <p class="project-desc">
+                            Created a custom data cleaning pipeline in Pandas to efficiently preprocess, standardize, and handle missing values across multi-source datasets.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Data Cleaning</span>
+                            <span>Data Preprocessing</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 11 -->
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-number">11</span>
+                            <i class="fa-solid fa-house-chimney-window project-icon"></i>
+                        </div>
+                        <h4 class="project-title">Housing Dataset Exploratory Data Analysis (EDA)</h4>
+                        <p class="project-desc">
+                            Conducted a thorough Exploratory Data Analysis (EDA) on housing datasets using NumPy and Python to extract statistical summaries and feature correlations.
+                        </p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>NumPy</span>
+                            <span>EDA</span>
+                            <span>Statistical Analysis</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= 5 & 6. EDUCATION & PROFESSIONAL TRAINING ================= -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Background &amp; Credentials</span>
+                <h2 class="section-title">Education &amp; Professional Training</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="timeline-grid">
+                <!-- Professional Training -->
+                <div class="timeline-card">
+                    <div class="timeline-badge">
+                        <i class="fa-solid fa-briefcase"></i> Professional Training
+                    </div>
+                    <span class="timeline-date">August 2026 – Present</span>
+                    <h3 class="timeline-title">Data Analytics Training</h3>
+                    <h4 class="timeline-org">
+                        <i class="fa-solid fa-building"></i> Zillionsoftech, Rewari
+                    </h4>
+                    <p class="timeline-desc">
+                        Focused on end-to-end data analytics workflow including data preprocessing, 
+                        database architecture, and executive business dashboards.
+                    </p>
+                </div>
+
+                <!-- Education -->
+                <div class="timeline-card">
+                    <div class="timeline-badge">
+                        <i class="fa-solid fa-graduation-cap"></i> Education
+                    </div>
+                    <span class="timeline-date">2023 – Present</span>
+                    <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+                    <h4 class="timeline-org">
+                        <i class="fa-solid fa-university"></i> Indira Gandhi University, Haryana
+                    </h4>
+                    <p class="timeline-desc">
+                        Currently pursuing; establishing a solid baseline in software structures, 
+                        database systems, and logic building.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 7. CONTACT ME SECTION ================= -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+                <p class="section-subtitle">
+                    Available for entry-level Data Analyst opportunities, internships, and analytics discussions.
+                </p>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Email -->
+                <a href="mailto:nikitagulia243@gmail.com" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h3>Email Address</h3>
+                    <p>nikitagulia243@gmail.com</p>
+                    <span class="contact-action">Send an Email &rarr;</span>
+                </a>
+
+                <!-- Phone -->
+                <a href="tel:+918930188725" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h3>Phone Number</h3>
+                    <p>+91 8930188725</p>
+                    <span class="contact-action">Call Now &rarr;</span>
+                </a>
+
+                <!-- Location -->
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h3>Location</h3>
+                    <p>Gurugram, Haryana</p>
+                    <span class="contact-action">India</span>
+                </div>
+
+                <!-- GitHub -->
+                <a href="https://github.com/Nikita%20Gulia" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3>GitHub Profile</h3>
+                    <p>github.com/Nikita Gulia</p>
+                    <span class="contact-action">Visit GitHub &rarr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 8. FOOTER SECTION ================= -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <i class="fa-solid fa-chart-line"></i> Nikita<span>.Analytics</span>
+                </a>
+                <p>Aspiring Data Analyst • Gurugram, Haryana</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects (11)</a>
+                <a href="#education">Education &amp; Training</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Nikita. All Rights Reserved. Built with HTML5 &amp; CSS3.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
